@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+#right::-webkit-scrollbar {
+  display: none;
+}
+
+#scroll {
+  transition: transform 1s ease-in-out;
+}
+
+#right:hover #scroll {
+  transform: translateX(-100%);
+}
